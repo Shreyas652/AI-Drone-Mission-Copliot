@@ -1,0 +1,55 @@
+{
+  "analysis_type": "drone_image",
+  "detected_objects": [
+    {
+      "type": "vehicle",
+      "confidence": 87,
+      "description": "BTR-80 armored personnel carrier (8x8 wheeled), desert camouflage pattern, stationary on improved road facing NNW. Engine thermal signature suggests recent movement within 30 min.",
+      "military_significance": "high",
+      "approximate_location": "center-left",
+      "tactical_implications": "Indicates mechanized infantry element in AO; BTR-80 carries 30mm autocannon \u2014 threat to low-flying UAS below 1000m AGL"
+    },
+    {
+      "type": "defensive_position",
+      "confidence": 72,
+      "description": "Sandbagged fighting position with overhead concealment (probable log/earth construction), 6x4m footprint, crew-served weapon emplacement visible (probable PKM or DShK mount). Fields of fire oriented south-southwest.",
+      "military_significance": "high",
+      "approximate_location": "upper-right",
+      "tactical_implications": "Prepared defensive position suggests deliberate occupation, not hasty. Fields of fire cover southern approach \u2014 avoid ingress from this axis."
+    },
+    {
+      "type": "radar_station",
+      "confidence": 64,
+      "description": "Mobile radar installation on 6x6 chassis, parabolic antenna approximately 3m diameter, support vehicle adjacent. Antenna elevation suggests air search mode. Probable P-18 Spoon Rest or similar VHF band radar.",
+      "military_significance": "critical",
+      "approximate_location": "center",
+      "tactical_implications": "CRITICAL: VHF radar can detect stealth aircraft and small UAS at range. Provides early warning for integrated air defense system (IADS). Priority SEAD target."
+    },
+    {
+      "type": "personnel",
+      "confidence": 58,
+      "description": "3-4 personnel in military-pattern clothing near BTR-80, probable dismounted crew conducting vehicle maintenance or loading operations. No weapons visible at this resolution.",
+      "military_significance": "low",
+      "approximate_location": "center-left",
+      "tactical_implications": "Routine logistics activity. Personnel count low \u2014 suggests crew, not infantry squad. Monitor for reinforcement indicators."
+    }
+  ],
+  "terrain_assessment": "Semi-arid terrain with sparse scrub vegetation providing minimal concealment. Unpaved road network indicates secondary MSR. Moderate elevation changes (est. 20-30m relief) \u2014 some terrain masking possible for NOE flight profiles.",
+  "weather_visibility": "Clear conditions, estimated 15+ km visibility, solar angle suggests mid-morning collection. No atmospheric obscurants. Excellent conditions for EO/IR collection \u2014 but also means adversary visual detection range is maximized.",
+  "threat_level": "high",
+  "force_posture_assessment": "defensive",
+  "confidence_score": 73,
+  "recommended_actions": [
+    "IMMEDIATE: Task SIGINT asset to collect emissions from radar installation \u2014 confirm radar type and operational status",
+    "PRIORITY: Update SEAD target list with radar position; pre-plan HARM shot or loiter munition engagement",
+    "Cross-reference BTR-80 sighting with order of battle \u2014 probable battalion reconnaissance or flank security element",
+    "Schedule follow-up ISR pass at dusk (T+8hrs) for activity pattern analysis and thermal collection",
+    "Alert all friendly UAS operating below 3000m AGL of VHF radar threat in this grid square"
+  ],
+  "collection_recommendations": [
+    "Request SAR imagery for nighttime monitoring of vehicle movement",
+    "Task SIGINT for electronic order of battle development on radar emissions",
+    "Request multispectral imagery to detect camouflaged positions not visible in EO"
+  ],
+  "summary": "IMINT analysis reveals mechanized element with integrated air defense radar in defensive posture. VHF radar installation is PRIORITY INTELLIGENCE REQUIREMENT \u2014 assess as component of layered IADS. BTR-80 and defensive positions indicate deliberate occupation of this terrain. Recommend immediate SEAD planning and increased ISR coverage."
+}

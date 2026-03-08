@@ -1,0 +1,105 @@
+{
+  "analysis_type": "sensor_logs",
+  "anomalies": [
+    {
+      "sensor": "GPS",
+      "reading": "Position drift +15m over 30s, HDOP spike from 1.2 to 8.7, carrier-to-noise ratio drop 12dB on L1 band",
+      "severity": "high",
+      "probable_cause": "DELIBERATE GPS JAMMING \u2014 pattern inconsistent with natural multipath or ionospheric effects. Simultaneous L1 C/N0 degradation across all SVs is signature of broadband jammer within 2-3km.",
+      "confidence": 92,
+      "ew_assessment": "Active GPS denial operation. Jammer is portable class (2-5W) based on effective range and signal characteristics."
+    },
+    {
+      "sensor": "RF_spectrum",
+      "reading": "Narrowband emission at 2.395 GHz, -40dBm, pulsed at 1200 Hz PRF with 0.8\u03bcs pulse width. Secondary emission at 9.375 GHz detected intermittently.",
+      "severity": "medium",
+      "probable_cause": "Primary: Probable fire control or target acquisition radar operating in S-band \u2014 characteristics match SA-8 Gecko (Land Roll) engagement radar. Secondary (X-band): Navigation or surface search radar.",
+      "confidence": 75,
+      "ew_assessment": "SA-8 Land Roll radar in search mode (not tracking). If PRF shifts to staggered pattern or power increases, it indicates transition to tracking \u2014 IMMEDIATE evasion required."
+    },
+    {
+      "sensor": "magnetometer",
+      "reading": "Fluctuation \u00b12.5\u03bcT at heading 045\u00b0, periodic at 0.5Hz, amplitude increasing over last 120s",
+      "severity": "low",
+      "probable_cause": "Ferromagnetic anomaly consistent with large subsurface metallic structure (buried bunker, underground fuel storage, or tunnel system) at estimated depth 5-15m. Periodic fluctuation may indicate powered equipment (generator, ventilation).",
+      "confidence": 60,
+      "ew_assessment": "Not EW-related. Intelligence value: Possible underground facility \u2014 warrants further investigation with ground-penetrating radar."
+    }
+  ],
+  "threat_indicators": [
+    {
+      "type": "GPS_denial",
+      "confidence": 92,
+      "description": "Broadband GPS jamming detected \u2014 affects L1 civilian and L1 military signals. Estimated jammer location bearing 045\u00b0 from drone at 2-3km range based on signal strength gradient.",
+      "threat_system_assessment": "Portable GPS jammer (R-330Zh Zhitel or similar). Can deny GPS within 15-25km radius. Deployed to protect high-value target from GPS-guided munitions.",
+      "engagement_risk": "NAV SYSTEM DENIED \u2014 drone relying on INS will accumulate 100m error per 10 minutes without GPS correction."
+    },
+    {
+      "type": "fire_control_radar",
+      "confidence": 75,
+      "description": "SA-8 Gecko engagement radar emissions detected. Currently in SEARCH mode. System can transition to TRACK-WHILE-SCAN and engage within 4 seconds. Engagement range 1.5-12km, altitude 25-5000m.",
+      "threat_system_assessment": "SA-8 is mobile tactical SAM with organic radar \u2014 no external cueing required. 4 ready missiles per TELAR. Extremely dangerous to UAS operating below 5000m.",
+      "engagement_risk": "CRITICAL if radar transitions to tracking mode. Drone is within estimated engagement envelope."
+    }
+  ],
+  "electromagnetic_order_of_battle": [
+    {
+      "emitter_type": "GPS jammer (probable R-330Zh Zhitel)",
+      "estimated_location": "Bearing 045\u00b0 at 2-3km from sensor position",
+      "threat_level": "high",
+      "countermeasure": "Switch to INS/visual navigation. Report jammer location for SEAD targeting with anti-radiation munition."
+    },
+    {
+      "emitter_type": "SA-8 Land Roll fire control radar",
+      "estimated_location": "Bearing 090\u00b0 at estimated 5-8km (based on received power level)",
+      "threat_level": "critical",
+      "countermeasure": "Maintain terrain masking between drone and radar bearing. If Lock-on Warning activates: immediate dive to terrain masking altitude and egress perpendicular to threat bearing."
+    }
+  ],
+  "equipment_status": [
+    {
+      "sensor": "GPS",
+      "status": "degraded",
+      "cause": "adversary_action",
+      "recommendation": "IMMEDIATE: Engage INS backup. Report GPS denial zone boundaries. Current position accuracy degrading at ~10m/min without GPS."
+    },
+    {
+      "sensor": "camera_gimbal",
+      "status": "nominal",
+      "cause": "N/A",
+      "recommendation": "Camera unaffected by EW \u2014 continue ISR collection. EO/IR provides backup navigation reference."
+    },
+    {
+      "sensor": "RF_spectrum",
+      "status": "nominal",
+      "cause": "N/A",
+      "recommendation": "Increase scan rate in 2-4 GHz and 8-10 GHz bands. Set automated alert for PRF change on SA-8 frequency (indicates transition to tracking mode)."
+    },
+    {
+      "sensor": "datalink",
+      "status": "nominal",
+      "cause": "N/A",
+      "recommendation": "Monitor for datalink jamming \u2014 if GPS jammer operator is sophisticated, datalink denial may follow. Pre-program lost-link profile."
+    }
+  ],
+  "environmental_factors": [
+    "High ambient temperature (42\u00b0C) elevating IR sensor noise floor \u2014 may reduce FLIR detection range 20%",
+    "Dust layer at 200-500m AGL reducing LIDAR effective range to 60% of nominal"
+  ],
+  "overall_assessment": "CONTESTED ELECTROMAGNETIC ENVIRONMENT \u2014 Two active threat systems detected: (1) GPS jammer denying navigation within estimated 15km radius, and (2) SA-8 Gecko tactical SAM in search mode within 5-8km. GPS jammer deployment near SAM system indicates INTEGRATED air defense with navigation denial component. This is a professional, layered defense. The magnetometer anomaly suggests underground facility being protected by these systems \u2014 HIGH INTELLIGENCE VALUE.",
+  "ew_environment_classification": "contested",
+  "alert_level": "high",
+  "recommended_actions": [
+    "IMMEDIATE: Switch all UAS to INS backup navigation and program lost-link RTB profiles",
+    "URGENT: Alert all friendly aircraft within 25km of GPS denial zone \u2014 GPS-guided munitions will be INEFFECTIVE",
+    "PRIORITY: Geo-locate GPS jammer for SEAD targeting \u2014 bearing 045\u00b0, range 2-3km from sensor position",
+    "PRIORITY: Maintain SA-8 radar monitoring \u2014 any PRF change triggers automatic evasion",
+    "Task SIGINT asset to build complete EOB \u2014 likely additional emitters not yet detected",
+    "Investigate magnetometer anomaly with ground-penetrating radar \u2014 possible underground C2 or storage facility"
+  ],
+  "countermeasures": [
+    "GPS denial: INS fallback, terrain-referenced navigation, visual pilotage",
+    "SA-8 threat: Terrain masking, altitude below radar horizon when possible, pre-planned egress routes",
+    "Datalink protection: Reduce transmission power, use directional antenna, maintain backup autonomous profile"
+  ]
+}

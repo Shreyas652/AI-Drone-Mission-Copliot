@@ -1,0 +1,48 @@
+{
+  "analysis_type": "video_frame",
+  "moving_objects": [
+    {
+      "type": "vehicle_convoy",
+      "direction": "NNW (heading ~340\u00b0)",
+      "speed_estimate": "30-40 km/h based on dust signature and frame-to-frame displacement",
+      "description": "3-vehicle convoy on improved road: lead vehicle probable BRDM-2 scout car, followed by 2x Ural cargo trucks. Tactical spacing ~100m indicates military column discipline.",
+      "military_assessment": "Resupply convoy with scout escort \u2014 indicates active logistic sustainment. BRDM-2 escort suggests route is considered contested or within threat range."
+    },
+    {
+      "type": "personnel_group",
+      "direction": "stationary",
+      "speed_estimate": "0",
+      "description": "6-8 personnel at fortified position adjacent to road. 2 personnel appear to be manning a crew-served weapon position (probable PKM or DShK based on silhouette). Others in standing/seated positions.",
+      "military_assessment": "Established checkpoint or traffic control point. Crew-served weapon indicates prepared to engage vehicles \u2014 confirm ROE before friendly forces approach."
+    }
+  ],
+  "personnel": [
+    {
+      "count": "6-8",
+      "activity": "checkpoint_operations \u2014 static security with active vehicle screening",
+      "threat_assessment": "MEDIUM \u2014 no hostile indicators toward ISR platform, but crew-served weapon can engage low-flying UAS",
+      "armed_indicators": "Crew-served weapon emplacement confirmed. Individual weapons not discernible at this resolution.",
+      "pid_status": "probable \u2014 military personnel at established position with weapons"
+    }
+  ],
+  "activity_pattern": "Routine military logistics movement with dedicated security. Convoy is following established route \u2014 no evasive driving observed. Checkpoint operations appear systematic, not hasty.",
+  "pattern_of_life_assessment": "normal",
+  "threat_indicators": [
+    "Checkpoint DShK/HMG can engage UAS up to 1500m AGL",
+    "Convoy BRDM-2 may have SA-16/SA-18 MANPADS onboard",
+    "Fixed checkpoint position suggests adversary considers this route a key MSR"
+  ],
+  "threat_level": "medium",
+  "collateral_concerns": "No civilian vehicles or structures visible in this frame. However, road appears to be shared-use \u2014 civilian traffic possible in other frames.",
+  "tracking_recommendations": [
+    "Continue tracking convoy to identify destination \u2014 probable FOB or logistics point",
+    "Log checkpoint GPS coordinates for friendly force route planning (AVOID or CLEAR)",
+    "Track convoy timing over 72 hours to determine resupply schedule \u2014 enables interdiction planning",
+    "Monitor for MANPADS deployment from escort vehicle during future passes"
+  ],
+  "additional_collection_needed": [
+    "Night IR pass to determine if checkpoint is 24-hour or daytime only",
+    "SIGINT collection on convoy radio frequencies for ORBAT development"
+  ],
+  "summary_template": "Frame {frame_num}/{total}: FMV confirms active military logistics along this MSR. 3-vehicle resupply convoy with BRDM-2 escort moving NNW at 30-40 km/h. Established checkpoint with crew-served weapon at grid. Activity assessed as ROUTINE resupply \u2014 recommend sustained collection to establish pattern for interdiction planning. No immediate threat to ISR platform above 2000m AGL."
+}

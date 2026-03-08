@@ -1,0 +1,83 @@
+{
+  "analysis_type": "terrain_map",
+  "terrain_type": "Semi-arid desert with scattered mesa formations and arroyo drainage systems",
+  "oakoc_analysis": {
+    "observation": "Ridge lines at 1200m provide excellent observation across entire valley (15+ km LOS). Mesa formations create dead space on reverse slopes \u2014 exploitable for concealed movement.",
+    "avenues_of_approach": "PRIMARY: MSR through valley floor (wheeled/tracked). SECONDARY: Arroyo system E-W (dismounted/light vehicles only). AIR: Multiple corridors \u2014 terrain masking available along ridge lines.",
+    "key_terrain": [
+      "Ridge crest (Hill 1200) \u2014 controls observation across valley",
+      "MSR/arroyo intersection \u2014 natural chokepoint",
+      "Cleared area SE \u2014 only viable LZ within 10km"
+    ],
+    "obstacles": [
+      "Ridge requires 200m altitude clearance or 8km bypass",
+      "Arroyo walls 3-5m vertical \u2014 impassable to wheeled vehicles",
+      "Power lines crossing valley floor at 30m AGL"
+    ],
+    "cover_concealment": "Concealment: arroyo system provides hull-down positions (ground), mesa shadows at dawn/dusk (air). Cover: ridge reverse slopes provide hard cover from direct fire. Minimal vegetation concealment."
+  },
+  "traversability": {
+    "ground_wheeled": "Good on MSR, poor to impassable off-road due to arroyos and soft sand",
+    "ground_tracked": "Moderate \u2014 can navigate arroyos at crossing points, soft sand reduces speed 40%",
+    "ground_dismounted": "Good \u2014 arroyo system provides movement corridors with concealment",
+    "air": "Excellent above 500m AGL. Below 200m: turbulence on lee side of ridge (15-25 kt gusty), arroyo provides terrain masking corridor"
+  },
+  "key_features": [
+    {
+      "type": "ridge_line",
+      "description": "NW-SE ridgeline, 1200m peak, 4km length, steep SW face (30\u00b0+), gradual NE slope",
+      "tactical_significance": "DOMINANT: Controls observation over entire operational area. Whoever holds this ridge sees everything.",
+      "who_benefits": "both"
+    },
+    {
+      "type": "arroyo_system",
+      "description": "Major dry riverbed system running E-W, 3-5m deep, 10-30m wide, branching tributaries",
+      "tactical_significance": "Natural obstacle for wheeled vehicles. Excellent concealed movement corridor for dismounted forces. Low-altitude drone corridor with complete terrain masking from S/SE.",
+      "who_benefits": "both"
+    },
+    {
+      "type": "cleared_area",
+      "description": "Flat compacted surface 800x400m with < 2% slope, firm soil, no obstructions within 200m",
+      "tactical_significance": "Only viable LZ in AO for rotary wing. Can support CH-47 class aircraft. Security concern: overlooked by ridge positions.",
+      "who_benefits": "friendly"
+    }
+  ],
+  "landing_zones": [
+    {
+      "location": "Cleared area SE of ridge",
+      "suitability": "good",
+      "size_estimate": "800x400m \u2014 supports multi-ship LZ",
+      "approach_axis": "Approach from E or NE to avoid ridge turbulence. Departure to E preferred for terrain clearance.",
+      "hazards": [
+        "Dust signature on approach (visible 5+ km)",
+        "Power lines 600m N at 30m AGL",
+        "Ridge positions can observe LZ \u2014 security element required"
+      ],
+      "security_assessment": "CONDITIONAL \u2014 requires suppression or monitoring of ridge positions before use"
+    }
+  ],
+  "concealment_areas": [
+    "Arroyo system provides hull-down positions for ground vehicles at crossing points",
+    "Mesa formations create shadow concealment at dawn (0500-0700) and dusk (1800-2000) \u2014 drone loiter timing should exploit these windows",
+    "Ridge reverse slope (NE side) \u2014 invisible to observation from valley floor"
+  ],
+  "obstacles": [
+    "Ridge requires minimum 1400m MSL (200m AGL above crest) for safe flyover \u2014 or 8km bypass around NW end",
+    "Power lines crossing valley floor \u2014 30m AGL, orientated N-S, steel towers every 200m. COLLISION HAZARD for low-flying UAS.",
+    "Arroyo walls prevent wheeled vehicle crossing except at 3 identified ford points"
+  ],
+  "drone_operation_impact": {
+    "turbulence_zones": "Lee side (SW) of ridge in winds > 15 kt: expect moderate turbulence and 200m altitude excursions. Arroyo canyon effect may create localized updrafts.",
+    "radar_masking": "Ridge provides excellent radar masking from S/SE threats. Arroyo provides masking from ground-based radars for drones < 5m AGL. Masking angle from ridge crest: 12\u00b0 for sensors at valley floor.",
+    "comm_dead_zones": "Ridge blocks LOS from GCS positions in valley to NE side. Two comm dead zones identified: (1) arroyo bend at grid center, (2) mesa shadow SE. Recommend relay or high-altitude comm link.",
+    "emergency_landing": "3 emergency landing options: (1) Cleared area LZ \u2014 best option, (2) MSR straightaway 1.2km section, (3) Flat arroyo bed in dry season only"
+  },
+  "recommended_routes": [
+    "CONCEALED INGRESS: Follow arroyo corridor E-W at < 10m AGL, terrain masked from all directions. Exit at arroyo-MSR junction and climb for sensor coverage.",
+    "HIGH OVERWATCH: Approach from NE (behind ridge), climb to 1500m MSL over ridge crest, orbit on enemy side for maximum sensor coverage. Exposed to radar but maximizes collection.",
+    "TERRAIN MASKING RUN: Follow ridge line NW-SE at 50m below crest on friendly side. Pop up for sensor snapshot, descend behind ridge. Minimizes exposure time."
+  ],
+  "minimum_safe_altitude": "500m AGL over ridge (1700m MSL) for safe clearance including turbulence margin. 100m AGL in valley floor (400m MSL). Power line clearance: minimum 50m AGL in valley.",
+  "overall_assessment": "Terrain strongly favors observation from ridge positions \u2014 critical to control or monitor. Ground movement channeled to MSR and arroyo fords. Air operations largely unobstructed above 500m AGL but terrain masking available for low-altitude approaches via arroyo system. LZ available but requires security. Key vulnerability: power lines in valley are collision hazard for low-altitude UAS operations at night.",
+  "elevation_assessment_template": "Region {region}: 300-1200m ASL, 900m total relief. Valley floor 300-400m, ridge crest 1200m. Pressure altitude affects UAS performance \u2014 plan for 15% thrust reduction at ridge altitude."
+}

@@ -1,0 +1,114 @@
+{
+  "analysis_type": "intel_report",
+  "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+  "executive_summary_template": "BOTTOM LINE UP FRONT: Multi-source intelligence from {source_count} collection products confirms adversary force buildup in the AO with INTEGRATED AIR DEFENSE capability. The most significant development is the detection of SA-8 tactical SAM system with co-located GPS jamming \u2014 indicating a professional, layered defense protecting a high-value target (probable underground facility). Recommend: (1) SEAD planning against SA-8 and GPS jammer, (2) GPS denial advisory to all friendly air, (3) Increased ISR coverage to establish full ORBAT.",
+  "situation_overview": "The AO presents a complex operational environment with an adversary employing multi-layered defense. IMINT confirms mechanized forces in defensive posture with at least one BTR-80 APC, prepared fighting positions, and active logistics sustainment via regular convoy traffic on the NNW MSR. Satellite imagery reveals a military installation centered on a single-runway airfield with hardened aircraft shelters, expanding capacity (new HAS under construction), and an SA-11 Buk medium-range SAM battery providing area air defense. SIGINT/EW analysis confirms GPS denial operations and SA-8 tactical SAM with fire control radar in search mode. The combination of VHF early warning radar (P-18 Spoon Rest), SA-11 area defense, SA-8 point defense, and GPS jamming indicates a MATURE INTEGRATED AIR DEFENSE SYSTEM protecting this location.",
+  "threat_assessment": {
+    "air_threats": "CRITICAL: Three-tier IADS detected \u2014 (1) VHF early warning radar provides 200+km detection, (2) SA-11 Buk provides medium-range engagement (3-25km, up to 22000m), (3) SA-8 Gecko provides short-range point defense (1.5-12km). GPS jamming degrades precision munition effectiveness. ANY air operations within 25km require SEAD.",
+    "ground_threats": "MEDIUM: Mechanized infantry element (BTR-80, prepared positions with crew-served weapons). Checkpoint operations on MSR indicate area control. Not assessed as offensive posture \u2014 defensive and security operations.",
+    "ew_cyber_threats": "HIGH: Active GPS denial within estimated 15-25km radius. SA-8 radar in search mode \u2014 can transition to engagement in < 4 seconds. Datalink jamming capability unknown but should be assumed based on sophistication of EW deployment.",
+    "overall_level": "HIGH",
+    "details": "Adversary has established an integrated defense with air, ground, and EW components protecting what is assessed as a high-value installation. Force posture is defensive but capable of denying airspace within engagement envelopes."
+  },
+  "key_findings": [
+    {
+      "finding": "SA-11 Buk SAM battery identified in revetted position \u2014 has relocated 800m from previous assessment",
+      "source": "IMINT (satellite)",
+      "confidence": "high",
+      "timestamp": "current"
+    },
+    {
+      "finding": "GPS jamming operation active \u2014 broadband jammer (probable R-330Zh) bearing 045\u00b0 at 2-3km from sensor position",
+      "source": "sensor_logs/SIGINT",
+      "confidence": "high",
+      "timestamp": "current"
+    },
+    {
+      "finding": "SA-8 Gecko fire control radar detected in search mode \u2014 engagement range 1.5-12km, covers altitudes 25-5000m",
+      "source": "sensor_logs/SIGINT",
+      "confidence": "medium",
+      "timestamp": "current"
+    },
+    {
+      "finding": "VHF early warning radar (probable P-18 Spoon Rest) operational at airfield radar complex \u2014 provides IADS early warning",
+      "source": "IMINT (drone)",
+      "confidence": "medium",
+      "timestamp": "current"
+    },
+    {
+      "finding": "Subsurface magnetic anomaly detected \u2014 probable underground facility (bunker or storage) being protected by IADS",
+      "source": "sensor_logs (magnetometer)",
+      "confidence": "low",
+      "timestamp": "current"
+    },
+    {
+      "finding": "Military convoy (3 vehicles with BRDM-2 escort) conducting regular resupply on NNW MSR \u2014 indicates sustained operations",
+      "source": "IMINT (FMV)",
+      "confidence": "high",
+      "timestamp": "current"
+    },
+    {
+      "finding": "Airfield under expansion \u2014 new hardened aircraft shelter construction, vehicle count increased 40% from baseline",
+      "source": "IMINT (satellite change detection)",
+      "confidence": "high",
+      "timestamp": "current"
+    }
+  ],
+  "analysis": "ASSESSMENT: The adversary has established a MATURE INTEGRATED AIR DEFENSE SYSTEM to protect what is assessed as a strategically important installation. The layered defense includes early warning (VHF radar), area SAM (SA-11), point defense SAM (SA-8), navigation denial (GPS jamming), and ground security (mechanized checkpoint/patrol). This is NOT a hasty defense \u2014 the infrastructure, hardened positions, and ongoing construction indicate long-term occupation and capability expansion. The co-location of GPS jamming with SAM systems is doctrinally significant: it forces attacking aircraft to use non-precision weapons from within SAM engagement envelopes. ADVERSARY INTENT: Assessed as defensive/protective of the installation. No offensive indicators (no force staging, no forward supply prepositioning). However, the expanding capacity (new HAS, increased vehicle count) suggests the adversary is preparing to sustain higher operational tempo from this location in the near future.",
+  "adversary_intent_assessment": "DEFENSIVE/PROTECTIVE \u2014 building layered defense around high-value installation while expanding capacity for future operations. The investment in IADS and underground facilities indicates this is a strategic node, not a temporary position.",
+  "recommendations": [
+    {
+      "action": "Issue GPS DENIAL ADVISORY to all friendly air assets within 50km \u2014 GPS-guided munitions will not function within adversary jamming radius",
+      "priority": "immediate",
+      "rationale": "Prevents fratricide and mission failure from unexpected GPS loss"
+    },
+    {
+      "action": "Task SEAD package against SA-8 and GPS jammer \u2014 pre-plan HARM engagements on SA-8 radar frequency and loiter munition on jammer geolocation",
+      "priority": "immediate",
+      "rationale": "SA-8 must be suppressed before any UAS or manned aircraft operate below 5000m in the AO"
+    },
+    {
+      "action": "Increase satellite collection to DAILY \u2014 track SA-11 battery movements and monitor new construction at airfield",
+      "priority": "short_term",
+      "rationale": "SA-11 has demonstrated mobility (relocated 800m) \u2014 need to keep targeting data current"
+    },
+    {
+      "action": "Deploy SIGINT collection platform to build complete electromagnetic order of battle",
+      "priority": "short_term",
+      "rationale": "Current EOB is incomplete \u2014 likely additional radar and communication systems not yet detected"
+    },
+    {
+      "action": "Nominate underground facility for further investigation \u2014 request ground-penetrating radar survey or HUMINT tasking",
+      "priority": "long_term",
+      "rationale": "Underground facility may be adversary C2 node or strategic storage \u2014 targeting this facility could collapse entire defensive network"
+    }
+  ],
+  "collection_gaps": [
+    {
+      "gap": "Underground facility extent and purpose unknown",
+      "recommended_collection": "Ground-penetrating radar or HUMINT",
+      "priority": "high"
+    },
+    {
+      "gap": "SA-11 specific variant not confirmed",
+      "recommended_collection": "ELINT during active emissions",
+      "priority": "high"
+    },
+    {
+      "gap": "Night operations pattern not established",
+      "recommended_collection": "IR satellite pass 0200-0400 local",
+      "priority": "medium"
+    },
+    {
+      "gap": "Full communications network not mapped",
+      "recommended_collection": "COMINT tasking on VHF/UHF military frequencies",
+      "priority": "medium"
+    },
+    {
+      "gap": "Adversary force strength beyond immediate AO unknown",
+      "recommended_collection": "Wide-area satellite survey of rear area and supply routes",
+      "priority": "low"
+    }
+  ],
+  "confidence_level": "medium"
+}

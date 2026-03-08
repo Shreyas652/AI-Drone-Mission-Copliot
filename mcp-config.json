@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "drone-mission-copilot": {
+      "command": "python",
+      "args": ["backend/mcp_server.py"],
+      "description": "AI Drone Mission Risk & Intelligence Copilot — UAV operations, risk analysis, weather, RAG knowledge base, and autonomous OODA agent",
+      "env": {
+        "AWS_DEFAULT_REGION": "us-east-1"
+      }
+    }
+  }
+}

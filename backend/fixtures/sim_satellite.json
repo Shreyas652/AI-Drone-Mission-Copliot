@@ -1,0 +1,84 @@
+{
+  "analysis_type": "satellite_imagery",
+  "installations": [
+    {
+      "type": "airfield",
+      "description": "Single-runway military airfield (runway ~2400m, orientation 09/27), 4 hardened aircraft shelters (HAS) on north side, 2 open revetments south side. Active ops indicators: aircraft on apron, fuel trucks at POL point, runway markings fresh.",
+      "coordinates_in_image": "center",
+      "significance": "high",
+      "operational_status": "active \u2014 estimated 12-16 aircraft capacity",
+      "estimated_garrison": "Squadron-level (400-600 personnel based on facility footprint)"
+    },
+    {
+      "type": "radar_facility",
+      "description": "Early warning radar complex with 2 large antenna arrays (probable Nebo-M VHF AESA and Kasta-2 C-band), 3 support buildings, generator farm, comm antenna field. Hardened cable runs between antennas suggest integrated system.",
+      "coordinates_in_image": "north-east",
+      "significance": "critical",
+      "operational_status": "operational \u2014 antenna elevation consistent with active scan",
+      "estimated_garrison": "Company-level (80-120 personnel)"
+    }
+  ],
+  "vehicles": [
+    {
+      "type": "military_transport",
+      "count": 12,
+      "activity": "staged",
+      "description": "Convoy of 12 military cargo trucks (probable Ural-4320 type) staged in column formation near airfield main gate. Spacing consistent with pre-departure staging.",
+      "unit_assessment": "Logistics platoon conducting resupply \u2014 convoy size suggests battalion-level sustainment operation"
+    },
+    {
+      "type": "armored",
+      "count": 4,
+      "activity": "dispersed",
+      "description": "4 armored vehicles in dispersed tactical formation 800m SE of main installation. Turret orientation suggests security screen facing south. Probable BMP-2 or similar IFV.",
+      "unit_assessment": "Platoon-strength security element providing perimeter defense. Dispersal pattern indicates they expect aerial attack."
+    }
+  ],
+  "defensive_positions": [
+    {
+      "type": "SAM_battery",
+      "description": "SA-11 Buk battery position: 1 TELAR, 1 TEL, 1 SNOW DRIFT radar, 1 command vehicle in standard diamond formation. Revetted positions with camouflage nets (partially deployed).",
+      "threat_level": "critical",
+      "engagement_envelope": "3-25km range, 15m-22000m altitude. Lethal to ALL UAS and most manned aircraft in AO.",
+      "priority_for_sead": "PRIORITY 1 \u2014 must be suppressed before any air operations within 25km"
+    },
+    {
+      "type": "perimeter_defense",
+      "description": "Fortified perimeter with bermed fighting positions at 200m intervals, concertina wire double apron fence, 4 guard towers with probable searchlights.",
+      "threat_level": "medium",
+      "engagement_envelope": "Small arms and crew-served weapons effective to 1500m",
+      "priority_for_sead": "Not applicable \u2014 ground defense only"
+    }
+  ],
+  "infrastructure": [
+    {
+      "type": "MSR",
+      "description": "Paved 2-lane highway connecting airfield to national road network. Recently improved \u2014 fresh asphalt visible, no potholes. Bridge at km 3.2 is single-lane, potential choke point.",
+      "operational_impact": "Enables rapid ground reinforcement within 2-4 hours from rear area. Bridge is HIGH VALUE TARGET for interdiction.",
+      "target_value": "high"
+    },
+    {
+      "type": "supply_depot",
+      "description": "4 large covered storage buildings (each ~40x20m) with active loading docks, forklift operations visible. Adjacent open storage area with containerized cargo.",
+      "operational_impact": "Primary logistics hub for the installation. Destruction would degrade operations within 48-72 hours.",
+      "target_value": "high"
+    }
+  ],
+  "change_detection": "SIGNIFICANT CHANGES DETECTED: (1) New HAS under construction on airfield east side \u2014 not present in previous imagery \u2014 indicates capacity expansion. (2) Vehicle count increased approximately 40% from baseline \u2014 consistent with force buildup. (3) SAM battery has relocated 800m east from previous position \u2014 demonstrates mobility and unpredictability tactic. (4) New camouflage nets deployed over previously exposed vehicle parks.",
+  "cc_and_d_assessment": "Adversary employing active CC&D: camouflage nets over vehicle parks, SAM battery relocation, and possible decoy positions near guard towers. Southern vehicle dispersal pattern may include 1-2 decoys (heat signature analysis recommended).",
+  "overall_assessment": "Active military buildup with integrated air defense enhancement. Installation is FULLY OPERATIONAL with expanding capacity. SA-11 battery provides medium-range air defense umbrella over entire facility. Force posture is DEFENSIVE with increasing signs of preparation for sustained operations. Commander's assessment: This installation can prosecute air denial operations within 25km radius and support ground operations with mechanized element.",
+  "threat_level": "high",
+  "intelligence_value": "critical",
+  "recommended_actions": [
+    "IMMEDIATE: Update SEAD plan \u2014 SA-11 battery has relocated. Current GPS coordinates in targeting database are INVALID.",
+    "PRIORITY: Increase satellite collection to DAILY until force buildup stabilizes \u2014 need to track ORBAT changes",
+    "Task SIGINT assets to monitor radar facility emissions \u2014 confirm system types and operating modes",
+    "Request thermal/SAR follow-up to detect camouflaged positions and validate vehicle counts",
+    "Nominate bridge at km 3.2 for interdiction target list \u2014 severing MSR degrades reinforcement capability by 60%"
+  ],
+  "collection_gaps": [
+    "Cannot confirm SAM variant from optical imagery alone \u2014 need ELINT collection during radar operation",
+    "Underground facilities suspected but not confirmed \u2014 request ground-penetrating radar or HUMINT tasking",
+    "Night operations pattern unknown \u2014 need IR satellite pass during hours of darkness"
+  ]
+}
